@@ -1,0 +1,43 @@
+# Python / uv virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build, packaging & binary outputs (upload installers to Drive / GitHub Releases)
+build/
+dist/
+tmp_smoke/
+*.exe
+*.msi
+*.zip
+*.spec.bak
+
+# Point cloud datasets & generated test samples (NEVER commit sample survey!)
+data/*
+!data/.gitkeep
+*.ply
+*.las
+*.laz
+*.pcd
+
+# Local databases, logs & exported CSVs
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.csv
+logs/
+*.log
+
+# IDE / OS metadata
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
